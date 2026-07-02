@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--menu responsive-->>
+    <!--dimensionamiento-->>
+    <div class="main-header">
+        <!--container de menu flex-->
+        <div class="main-header__container">
+
+            <!--logo-->
+            <div class="main-header__logo">
+                MIS EVENTOS
+            </div>
+
+            <!-- boton hamburguesa-->
+            <button class="main-header__toggle" id="menu_toggle" >
+                <div class="main-header__bar"></div>
+                <div class="main-header__bar"></div>
+                <div class="main-header__bar"></div>
+            </button>
+
+            <!-- barra de navegacion-->
+            <nav class="main-nav" id="main-nav">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                            Buscar
+                        </a>
+                    </li>
+                    <li  class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                            Ayuda
+                        </a>
+                    </li>
+                    <li  class="main-nav__item">
+                        <a href="#" class="main-nav__link">
+                            Configuracion
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+    </div>
+    <div class="container">
+        <div class="month">
+            june
+        </div>
+        <div class="days">
+            <div class="days__item">mon</div>
+            <div class="days__item">tue</div>
+            <div class="days__item">wed</div>
+            <div class="days__item">thu</div>
+            <div class="days__item">fri</div>
+            <div class="days__item">sat</div>
+            <div class="days__item">sun</div>
+        </div>
+        
+        <div class="schedule">
+
+    <div class="schedule__days">1</div>
+
+    <div class="schedule__days">
+        <div>2</div>
+        <div class="event"> Clase HTML</div>
+        <div class="event-time">6:30 am</div>
+        <div class="event-place"> salon 210</div>
+    </div>
+
+    <div class="schedule__days">3</div>
+
+    <div class="schedule__days">
+        <div>4</div>
+        <div class="event">Organizar proyecto</div>
+        <div class="event-time ">2:00 pm</div>
+        <div class="event-place">Casa de david </div>
+    </div>
+
+    <div class="schedule__days">5</div>
+
+    <div class="schedule__days">
+        <div>6</div>
+        <div class="event"> Entrenamiento</div>
+        <div class="event-time">6:30 am</div>
+        <div class="event-place">Parque Central</div>
+    </div>
+
+    <div class="schedule__days">7</div>
+
+    <div class="schedule__days">
+        <div>8</div>
+        <div class="event"> Cena Familiar</div>
+        <div class="event-time">8:00 pm</div>
+        <div class="event-place">Casa</div>
+    </div>
+
+    <div class="schedule__days">9</div>
+
+    <div class="schedule__days">
+        <div>10</div>
+        <div class="event"> Compras</div>
+        <div class="event-time">5:00 pm</div>
+        <div class="event-place">Centro Comercial</div>
+    </div>
+
+    <div class="schedule__days">11</div>
+
+    <div class="schedule__days">
+        <div>12</div>
+        <div class="event">Cine</div>
+        <div class="event-time">4:30 pm</div>
+        <div class="event-place">Cine colombia </div>
+    </div>
+
+    <div class="schedule__days">13</div>
+
+    <div class="schedule__days">
+        <div>14</div>
+        <div class="event"> Partido</div>
+        <div class="event-time">4:00 pm</div>
+        <div class="event-place">Cancha sintetica</div>
+    </div>
+
+    <div class="schedule__days">15</div>
+
+    <div class="schedule__days">
+        <div>16</div>
+        <div class="event"> Reunión</div>
+        <div class="event-time">10:30 am</div>
+        <div class="event-place">Cafetería</div>
+    </div>
+
+    <div class="schedule__days">17</div>
+
+    <div class="schedule__days">
+        <div>18</div>
+        <div class="event"> Cumpleaños</div>
+        <div class="event-time">6:00 pm</div>
+        <div class="event-place">Salón comunal</div>
+    </div>
+
+    <div class="schedule__days">19</div>
+
+    <div class="schedule__days">
+        <div>20</div>
+        <div class="event"> Cita Médica</div>
+        <div class="event-time">2:00 pm</div>
+        <div class="event-place">Clínica restrepo</div>
+    </div>
+
+    <div class="schedule__days">21</div>
+    <div class="schedule__days">22</div>
+    <div class="schedule__days">23</div>
+    <div class="schedule__days">24</div>
+    <div class="schedule__days">25</div>
+    <div class="schedule__days">26</div>
+    <div class="schedule__days">27</div>
+    <div class="schedule__days">28</div>
+    <div class="schedule__days">29</div>
+    <div class="schedule__days">30</div>
+
+</div>
+    </div>
+    <script>
+
+        const menuToggle = document.getElementById("menu_toggle")
+        console.log(menuToggle)
+        const mainNav = document.getElementById("main-nav")
+        console.log(mainNav)
+
+        //evento click del boton//
+        menuToggle.addEventListener('click' , function(){
+            console.log("click funciono")
+
+            //reemplazar los estilos de main-nav por los siguientes//
+            mainNav.classList.toggle("main-nav__open")
+        })
+
+    </script>
+</body>
+</html>
